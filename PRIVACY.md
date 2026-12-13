@@ -1,6 +1,6 @@
 # PrivacyPenguin Privacy Policy
 
-Version 1.1 – effective November 5, 2026
+Version 1.2 – effective December 12, 2026
 
 PrivacyPenguin is made by Near Systems, the name under which the individual developer of PrivacyPenguin publishes it ("we", "us"). This policy
 explains what happens to information when you use the PrivacyPenguin app (including its background service and
@@ -22,10 +22,11 @@ To do its job, the Software stores the following **only on your computer**. We n
 |---|---|---|
 | The original values of settings it changed | So every change can be undone | `%ProgramData%\PrivacyPenguin` |
 | Your chosen settings and after-update preference | To keep your choice after Windows updates | `%ProgramData%\PrivacyPenguin\choices`, `%LOCALAPPDATA%\PrivacyPenguin` |
-| Change history | The History page | `%LOCALAPPDATA%\PrivacyPenguin` |
-| Logs (what was changed and when, errors, Windows account and computer names) | Troubleshooting | `%ProgramData%\PrivacyPenguin\logs`, `%LOCALAPPDATA%\PrivacyPenguin\logs` |
+| Change history | The History page | `%LOCALAPPDATA%\PrivacyPenguin`, and `%ProgramData%\PrivacyPenguin\history` for changes the background service made |
+| Logs (what was changed and when, errors, Windows account and computer names). The background service's logs are deleted after 30 days. | Troubleshooting | `%ProgramData%\PrivacyPenguin\logs`, `%LOCALAPPDATA%\PrivacyPenguin\logs` |
 | Update-check status (on/off, last check, newest version found) | The update check | `%ProgramData%\PrivacyPenguin\update.json` |
 | Your previous DNS settings, while Private DNS is on | So turning it off restores them | `%ProgramData%\PrivacyPenguin` |
+| One-time jobs you ran on the Tools page, and PC-wide settings an administrator turned off | So a job can be undone, and so another account's choice doesn't turn a setting back on | `%ProgramData%\PrivacyPenguin` |
 | A short note that PrivacyPenguin closed because of an error (time and error type), until the next start | To offer a support report once | `%LOCALAPPDATA%\PrivacyPenguin\last-crash.txt` |
 
 The **Privacy dashboard** shows which apps recently used your camera, microphone, location or screen capture. It reads
@@ -73,7 +74,8 @@ issue on GitHub) is governed by that website's privacy policy.
 **Support reports.** "Report a problem" (and the offers after an error or a failed change) shows a support report:
 PrivacyPenguin's and Windows' versions, which PrivacyPenguin settings are on, recent history, and the end of
 PrivacyPenguin's logs. It contains no passwords, files or browsing data, and Windows account names, the computer name,
-user folder paths and account IDs are replaced before you see it. **Nothing is sent:** you read the report, and only if
+user folder paths, account IDs and network addresses are replaced before you see it. Check it before you share it: a
+one-letter account name is not replaced. **Nothing is sent:** you read the report, and only if
 you save it and attach it to an issue does anyone else see it – and then it is public on GitHub.
 
 ## 3. GitHub page and downloads
@@ -113,7 +115,7 @@ can complain to your data protection authority. We will not discriminate against
 ## 8. Security
 
 The Software runs on your PC, stores its files in protected Windows folders (the shared folder can only be changed by
-administrators), and you can check that the installer comes from us with the SHA-256 checksum in its release notes (PrivacyPenguin is not yet code-signed; a later release will be).
+administrators; other accounts on the same PC can read it, including each account's chosen settings and the logs), and you can check that the installer comes from us with the SHA-256 checksum in its release notes (PrivacyPenguin is not yet code-signed; a later release will be).
 
 ## 9. Changes to this policy
 

@@ -1,4 +1,4 @@
-# PrivacyPenguin – setting reference
+# PrivacyPenguin setting reference
 
 Every setting PrivacyPenguin can change, with the exact registry values and services it writes and what Undo puts
 back. Generated from the app's own catalog (version 0.25.8), so it always matches what the app does.
@@ -860,7 +860,7 @@ Turns off the AI screen-analysis overlay on Copilot+ PCs.
 
 `ai.copilot` · Rating: Recommended · Preset: Recommended and Enhanced · Applies to: each account and whole PC · AI feature
 
-Turns off the older Copilot built into Windows and hides its taskbar button. It doesn't stop the newer Copilot app; remove that on the Security & AI page.
+Turns off the older Copilot built into Windows and hides its taskbar button. It doesn't stop the newer Copilot app; remove that on the Security & AI check page.
 
 **What you may notice:** The older Copilot is unavailable from the taskbar. Claude and ChatGPT are unaffected.
 
@@ -1042,7 +1042,7 @@ Stops showing recent files in Start, Jump Lists and File Explorer.
 
 Removes the Widgets button and taskbar weather. Widgets itself stays on the PC: the panel can still open with Win+W, and lock screen widgets are a separate setting. To remove it, use Tools > Remove apps > Uninstall Widgets.
 
-**What you may notice:** No Widgets button or taskbar weather. Recent Windows versions don't let apps change this; then turn Widgets off in Settings > Personalization > Taskbar.
+**What you may notice:** No Widgets button or taskbar weather. Recent Windows versions don't let apps change this. If it's blocked, turn Widgets off in Settings > Personalization > Taskbar.
 
 - Windows protects this setting from apps on current versions; if it refuses, change it in Windows Settings (`ms-settings:taskbar`).
 - Also shown as applied when `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced` → `TaskbarDa` (DWORD) is `0`.
@@ -1881,7 +1881,7 @@ Removes the Microsoft account sign-in button; Edge can't be signed in to a Micro
 
 `edge.ublock` · Rating: Trade-off · Preset: Enhanced · Applies to: whole PC
 
-Installs uBlock Origin Lite from the Edge Add-ons store: a free, open-source blocker that stops ads, trackers and known malware sites on web pages. Its cookie-notice list is switched on too, which hides cookie banners without clicking Accept, so nothing is agreed to. It runs inside Edge and sends nothing anywhere. Edge ignores this in a profile signed in with a personal Microsoft account.
+Installs uBlock Origin Lite from the Edge Add-ons store: a free, open-source blocker that stops ads, trackers and known malware sites on web pages. Its cookie-notice list is switched on too, which hides cookie banners without clicking Accept, so nothing is agreed to. It runs locally in Edge and sends no data. Edge ignores this in a profile signed in with a personal Microsoft account.
 
 **What you may notice:** Ads disappear on most sites; a few sites ask you to turn off ad blocking. You can switch the extension off on the Extensions page; undo removes it.
 
@@ -2243,7 +2243,7 @@ Chrome stops saving and autofilling names, addresses and form entries.
 
 `chrome.ublock` · Rating: Trade-off · Preset: Enhanced · Applies to: whole PC
 
-Installs uBlock Origin Lite from the Chrome Web Store: a free, open-source blocker that stops ads, trackers and known malware sites on web pages. Its cookie-notice list is switched on too, which hides cookie banners without clicking Accept, so nothing is agreed to. It runs inside Chrome and sends nothing anywhere.
+Installs uBlock Origin Lite from the Chrome Web Store: a free, open-source blocker that stops ads, trackers and known malware sites on web pages. Its cookie-notice list is switched on too, which hides cookie banners without clicking Accept, so nothing is agreed to. It runs locally in Chrome and sends no data.
 
 **What you may notice:** Ads disappear on most sites; a few sites ask you to turn off ad blocking. You can switch the extension off on the Extensions page; undo removes it.
 
@@ -2824,7 +2824,7 @@ Removes the OneDrive app with its own uninstaller. Your files in the OneDrive fo
 
 `remove.edge` · Remove apps · can be undone (Reinstall)
 
-Removes the Edge browser with its own uninstaller. Your Edge profile (favourites, passwords) is kept, and apps that show web pages inside them keep working (WebView2 stays).
+Removes the Edge browser with its own uninstaller. Your Edge profile (favorites, passwords) is kept, and apps that show web pages inside them keep working (WebView2 stays).
 
 **Before you run it:** Set another browser as default first. Windows Update may reinstall Edge later. Outside the EU, Microsoft doesn't officially support uninstalling Edge.
 
@@ -2832,9 +2832,9 @@ Removes the Edge browser with its own uninstaller. Your Edge profile (favourites
 
 `remove.edge-data` · Remove apps · can't be undone
 
-Deletes your Edge profile on this PC: favourites, saved passwords, history, cookies and autofill data. Use it after uninstalling Edge, or to start Edge fresh.
+Deletes your Edge profile on this PC: favorites, saved passwords, history, cookies and autofill data. Use it after uninstalling Edge, or to start Edge fresh.
 
-**Before you run it:** This can't be undone. If you're switching browsers, import your favourites and passwords into the new browser first. Data synced to your Microsoft account stays in the cloud.
+**Before you run it:** This can't be undone. If you're switching browsers, import your favorites and passwords into the new browser first. Data synced to your Microsoft account stays in the cloud.
 
 ### Uninstall Widgets
 
